@@ -1,3 +1,6 @@
+# 1.8.6
+- „Meine Erweiterungen“: Knöpfe im Kopfbereich nebeneinander statt untereinander – der Kopf ist dadurch deutlich niedriger
+
 # 1.8.5
 - Admin-Dateien mit neuem Dateinamen ausgeliefert: Der Browser lud nach dem Update auf 1.8.3/1.8.4 noch die alte, zwischengespeicherte Datei (Umschalter „Details“ und Changelog-Korrektur fehlten)
 

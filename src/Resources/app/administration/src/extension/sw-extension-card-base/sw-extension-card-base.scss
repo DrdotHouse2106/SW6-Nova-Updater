@@ -146,3 +146,16 @@ body.dh-compact {
         display: none;
     }
 }
+
+// Knöpfe im Kopf von „Meine Erweiterungen“ nebeneinander statt untereinander (Shopware: Spalte)
+.sw-extension-store-purchased .sw-meteor-page__smart-bar-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+
+    & > * {
+        margin: 0;
+    }
+}
