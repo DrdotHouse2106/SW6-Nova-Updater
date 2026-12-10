@@ -15,6 +15,14 @@ Shopware.Component.override('sw-extension-my-extensions-index', {
             dhGithubInstallRepository: '',
             dhGithubCheckingAll: false,
             dhGithubChangelogAfter: [],
+            // Kompakte Ansicht: GitHub-Zeile und „Installiert …“ ausblenden (Standard)
+            dhDetails: (() => {
+                try {
+                    return window.localStorage.getItem('dhGithubDetails') === '1';
+                } catch {
+                    return false;
+                }
+            })(),
         };
     },
 
@@ -26,7 +34,12 @@ Shopware.Component.override('sw-extension-my-extensions-index', {
         },
     },
 
+    beforeUnmount() {
+        document.body.classList.remove('dh-compact');
+    },
+
     created() {
+        document.body.classList.toggle('dh-compact', !this.dhDetails);
         // Hinweise aus einer Installation/Aktualisierung vor dem Neuladen der Seite.
         // Kurz warten: Direkt nach dem Neuladen ist die Sprache der Administration evtl. noch nicht gesetzt.
         // „Was ist neu?“ zu den eben aktualisierten Plugins
@@ -42,6 +55,16 @@ Shopware.Component.override('sw-extension-my-extensions-index', {
     },
 
     methods: {
+        dhToggleDetails() {
+            this.dhDetails = !this.dhDetails;
+            try {
+                window.localStorage.setItem('dhGithubDetails', this.dhDetails ? '1' : '0');
+            } catch {
+                // ohne Speicher gilt die Auswahl nur bis zum Neuladen
+            }
+            document.body.classList.toggle('dh-compact', !this.dhDetails);
+        },
+
         /**
          * Alle verknüpften Plugins sofort auf Updates prüfen und die Karten aktualisieren.
          */

@@ -119,6 +119,10 @@
             "noNotes": "There are no notes for this version.",
             "loadError": "The release notes could not be loaded from GitHub.",
             "updateNow": "Update now"
+        },
+        "details": {
+            "show": "Show details",
+            "hide": "Hide details"
         }
     }
 }

@@ -1,3 +1,6 @@
+# 1.8.4
+- „Meine Erweiterungen“: Umschalter **„Details einblenden / ausblenden“** in der Kopfleiste. Kompakt (Standard) zeigt je Plugin nur Name, Version und – falls vorhanden – das verfügbare Update; GitHub-Zeile, „Prüfen“ und „Installiert vor …“ erscheinen erst mit Details. Die Wahl wird im Browser gespeichert
+
 # 1.8.3
 - „Was ist neu?“: Release-Notizen im HTML-Format (z. B. PayPal für Shopware: `<ul><li>…`) werden als Liste angezeigt statt als roher HTML-Text; Entities wie `&quot;` werden dekodiert, alles bleibt maskiert
 

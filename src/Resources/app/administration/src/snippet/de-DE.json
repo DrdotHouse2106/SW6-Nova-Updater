@@ -119,6 +119,10 @@
             "noNotes": "Zu dieser Version gibt es keine Notizen.",
             "loadError": "Die Release-Notizen konnten nicht von GitHub geladen werden.",
             "updateNow": "Jetzt aktualisieren"
+        },
+        "details": {
+            "show": "Details einblenden",
+            "hide": "Details ausblenden"
         }
     }
 }

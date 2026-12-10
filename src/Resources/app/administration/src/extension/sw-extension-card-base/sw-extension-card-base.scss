@@ -137,3 +137,12 @@
     color: var(--color-text-secondary-default, #52667a);
     font-size: 12px;
 }
+
+// Kompakte Ansicht (Umschalter „Details ein-/ausblenden“ in „Meine Erweiterungen“)
+body.dh-compact {
+    .dh-github-updater-card__row,
+    .dh-github-updater-card__check,
+    .sw-extension-card-base__meta-info > span {
+        display: none;
+    }
+}

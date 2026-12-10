@@ -13,6 +13,14 @@
     </mt-button>
 
     <mt-button
+        class="dh-github-updater__details-button"
+        variant="secondary"
+        @click="dhToggleDetails"
+    >
+        {{ dhDetails ? $tc('dh-github-updater.details.hide') : $tc('dh-github-updater.details.show') }}
+    </mt-button>
+
+    <mt-button
         v-if="dhGithubUpdaterAllowed"
         class="dh-github-updater__catalog-button"
         variant="secondary"
