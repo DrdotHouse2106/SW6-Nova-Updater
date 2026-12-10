@@ -71,7 +71,9 @@ Component.register('dh-github-changelog-modal', {
 
         /**
          * Kleines, sicheres Markdown: erst alles maskieren, dann Listen, Überschriften,
-         * **fett**, `Code` und https-Links umsetzen.
+         * **fett**, `Code` und https-Links umsetzen. Release-Notizen in HTML (z. B. PayPal:
+         * <ul><li>…</li></ul>) werden vorher in Text-Listen umgewandelt, Tags entfernt und
+         * Entities dekodiert – maskiert wird danach trotzdem alles.
          */
         render(markdown) {
             const escape = (text) => text
@@ -86,7 +88,19 @@ Component.register('dh-github-changelog-modal', {
 
             const html = [];
             let list = false;
-            (markdown || '').replace(/\r/g, '').split('\n').forEach((line) => {
+            (markdown || '')
+                .replace(/<li[^>]*>/gi, '\n- ')
+                .replace(/<br\s*\/?>|<\/(p|li|ul|ol|h\d)>/gi, '\n')
+                .replace(/<[^>]+>/g, '')
+                .replace(/&quot;/g, '"')
+                .replace(/&#0?39;/g, "'")
+                .replace(/&lt;/g, '<')
+                .replace(/&gt;/g, '>')
+                .replace(/&amp;/g, '&')
+                .replace(/\r/g, '').split('\n').forEach((line) => {
+                if (line.trim() === '') {
+                    return;
+                }
                 const item = line.match(/^\s*[-*]\s+(.*)$/);
                 if (item) {
                     if (!list) {

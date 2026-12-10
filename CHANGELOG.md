@@ -1,3 +1,6 @@
+# 1.8.3
+- „Was ist neu?“: Release-Notizen im HTML-Format (z. B. PayPal für Shopware: `<ul><li>…`) werden als Liste angezeigt statt als roher HTML-Text; Entities wie `&quot;` werden dekodiert, alles bleibt maskiert
+
 # 1.8.2
 - Katalog: Nova GoCardless (SEPA-Lastschrift über GoCardless) aufgenommen
 
