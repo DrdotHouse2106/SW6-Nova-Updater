@@ -1,3 +1,6 @@
+# 1.8.8
+- Kopfbereich „Meine Erweiterungen“: Die Knopf-Spalte ist so breit wie nötig (statt fester 30 %), die Knöpfe stehen dadurch in höchstens zwei Zeilen
+
 # 1.8.7
 - Kopf-Knöpfe nebeneinander (1.8.6) griff nicht: Shopwares eigene Regel war gleich spezifisch und wurde später geladen. Jetzt mit höherer Spezifität
 

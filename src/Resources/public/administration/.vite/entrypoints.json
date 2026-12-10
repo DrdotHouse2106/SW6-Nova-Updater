@@ -3,7 +3,7 @@
   "entryPoints": {
     "dh-github-updater": {
       "css": [
-        "/bundles/dhgithubupdater/administration/assets/dh-github-updater-062f7c70.css"
+        "/bundles/dhgithubupdater/administration/assets/dh-github-updater-3d0f2d87.css"
       ],
       "dynamic": [],
       "js": [

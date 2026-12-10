@@ -160,3 +160,12 @@ body.dh-compact {
         margin: 0;
     }
 }
+
+// Spalte der Knöpfe so breit wie nötig (Shopware: feste 30 %), höchstens etwa zwei Zeilen
+.sw-extension-store-purchased .sw-meteor-page__smart-bar .sw-meteor-page__smart-bar-content {
+    grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.sw-extension-store-purchased .sw-meteor-page__smart-bar .sw-meteor-page__smart-bar-actions {
+    max-width: 620px;
+}
