@@ -1,3 +1,6 @@
+# 1.8.7
+- Kopf-Knöpfe nebeneinander (1.8.6) griff nicht: Shopwares eigene Regel war gleich spezifisch und wurde später geladen. Jetzt mit höherer Spezifität
+
 # 1.8.6
 - „Meine Erweiterungen“: Knöpfe im Kopfbereich nebeneinander statt untereinander – der Kopf ist dadurch deutlich niedriger
 

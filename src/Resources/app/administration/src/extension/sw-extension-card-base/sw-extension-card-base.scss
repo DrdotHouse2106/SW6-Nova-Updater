@@ -148,7 +148,8 @@ body.dh-compact {
 }
 
 // Knöpfe im Kopf von „Meine Erweiterungen“ nebeneinander statt untereinander (Shopware: Spalte)
-.sw-extension-store-purchased .sw-meteor-page__smart-bar-actions {
+// höhere Spezifität als Shopwares „.sw-meteor-page__smart-bar .sw-meteor-page__smart-bar-actions“
+.sw-extension-store-purchased .sw-meteor-page__smart-bar .sw-meteor-page__smart-bar-actions {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: flex-end;
