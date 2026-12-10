@@ -1,3 +1,6 @@
+# 1.8.5
+- Admin-Dateien mit neuem Dateinamen ausgeliefert: Der Browser lud nach dem Update auf 1.8.3/1.8.4 noch die alte, zwischengespeicherte Datei (Umschalter „Details“ und Changelog-Korrektur fehlten)
+
 # 1.8.4
 - „Meine Erweiterungen“: Umschalter **„Details einblenden / ausblenden“** in der Kopfleiste. Kompakt (Standard) zeigt je Plugin nur Name, Version und – falls vorhanden – das verfügbare Update; GitHub-Zeile, „Prüfen“ und „Installiert vor …“ erscheinen erst mit Details. Die Wahl wird im Browser gespeichert
 
